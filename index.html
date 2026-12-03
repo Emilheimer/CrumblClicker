@@ -3,10 +3,10 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-    <title>Crumbl Clicker: Legend v2.6.3</title>
+    <title>Crumbl Clicker: Legend v2.6.4</title>
     <style>
         :root { --primary: #f1c40f; --bg: #050505; --panel: #111; --text: #eee; --accent: #3498db; --gold: #ffd700; --danger: #e74c3c; --success: #2ecc71; --info: #3498db; --token: #9b59b6; }
-        body { margin: 0; font-family: 'Segoe UI', sans-serif; background: var(--bg); color: var(--text); height: 100vh; overflow: hidden; user-select: none; }
+        body { margin: 0; font-family: 'Pixel', monospace; background: var(--bg); color: var(--text); height: 100vh; overflow: hidden; user-select: none; }
         .version-tag { position: fixed; top: 12px; left: 15px; font-size: 0.8rem; color: #666; font-weight: bold; z-index: 1000; pointer-events: none; }
         
         /* Steuerungs-Buttons oben rechts */
@@ -161,7 +161,7 @@
         .audio-slider { width: 100%; -webkit-appearance: none; background: #222; height: 6px; border-radius: 3px; outline: none; }
         .audio-slider::-webkit-slider-thumb { -webkit-appearance: none; width: 14px; height: 14px; border-radius: 5px; background: var(--primary); cursor: pointer; transition: transform 0.1s; }
         .audio-slider::-webkit-slider-thumb:hover { transform: scale(1.2); }
-        .audio-vol-text { font-family: monospace; width: 35px; text-align: right; font-size: 0.8rem; color: #888; }
+        .audio-vol-text { font-family: 'Pixel', monospace; width: 35px; text-align: right; font-size: 0.8rem; color: #888; }
         .forgot-password-link { display: block; text-align: right; font-size: 0.75rem; color: #888; text-decoration: none; margin-top: 5px; cursor: pointer; transition: color 0.2s; }
         .forgot-password-link:hover { color: var(--primary); }
 
@@ -176,7 +176,7 @@
             .menu-open-btn { display: inline-block; }
             .top-right-controls { flex-direction: row-reverse; align-items: center; top: 8px; right: 10px; }
             .music-toggle-btn { max-width: 110px; font-size: 0.7rem; padding: 4px 8px; }
-            .menu-open-btn { padding: 4px 10px; font-size: 0.85rem; }
+            .menu-open-btn { padding: 4px 10px; font-size: 0.75rem; }
             header { margin-top: 45px; }
         }
     </style>
@@ -185,11 +185,16 @@
 
 <!-- === DESIGN & HINTERGRUND === -->
 <style>
-  body {
+@font-face {
+    font-family: 'Pixel';
+    src: url('Minecraft.ttf') format('truetype');
+}
+
+body {
     margin: 0;
     overflow: hidden;
-    font-family: sans-serif;
-  }
+    font-family: 'Pixel', monospace;
+}
 
   /* Rotierender Strahlen-Hintergrund */
   .cookie-background {
@@ -240,7 +245,7 @@
 
 <img src="schein.png" alt="Schein" style="position: absolute; top: 37%; left: 50%; width: 200px; height: 200px; z-index: -1; pointer-events: none; animation: rotateShine 20s linear infinite;">
 
-<div class="version-tag">v2.6.3 by Kudłæx</div>
+<div class="version-tag">v2.6.4 by Kudłæx</div>
 <div class="top-right-controls">
     <button id="musicToggleBtn" class="music-toggle-btn">🔇 Musik: AUS</button>
     <button id="menuOpenBtn" class="menu-open-btn" onclick="openStartMenu()">☰</button>
@@ -345,7 +350,7 @@
             <div class="credit-box">
                 <b>🎮 Spiel</b>
                 <p>Crumbl Clicker: Legend</p>
-                <p style="font-size: 0.75rem; color: #777;">Version 2.6.3</p>
+                <p style="font-size: 0.75rem; color: #777;">Version 2.6.4</p>
             </div>
 
             <div class="credit-box">
